@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/testSubmissionFormFragment">
+
+    <fragment
+        android:id="@+id/testSubmissionFormFragment"
+        android:name="com.example.utsandroid_pa4_10122323_ghina.ui.form.TestSubmissionFormFragment"
+        android:label="Form Pengisian Data"
+        tools:layout="@layout/fragment_test_submission_form">
+        
+        <action
+            android:id="@+id/action_form_to_review"
+            app:destination="@id/testSubmissionReviewFragment" />
+            
+    </fragment>
+
+    <fragment
+        android:id="@+id/testSubmissionReviewFragment"
+        android:name="com.example.utsandroid_pa4_10122323_ghina.ui.review.TestSubmissionReviewFragment"
+        android:label="Hasil Pengisian Data Tes"
+        tools:layout="@layout/fragment_test_submission_review">
+        
+        <action
+            android:id="@+id/action_review_to_success"
+            app:destination="@id/testSubmissionSuccessFragment" />
+            
+    </fragment>
+
+    <fragment
+        android:id="@+id/testSubmissionSuccessFragment"
+        android:name="com.example.utsandroid_pa4_10122323_ghina.ui.success.TestSubmissionSuccessFragment"
+        android:label="Berhasil Mendapatkan Akses"
+        tools:layout="@layout/fragment_test_submission_success" />
+
+</navigation>
